@@ -196,17 +196,26 @@ def max_amount(text: str) -> int:
     return best
 
 
+# 금액을 담는 그릇일 뿐인 키워드: 적힌 금액이 있으면 그 금액을 그대로 쓴다.
+GENERIC_KEYS = {"상품권", "이용권", "쿠폰", "네이버페이", "카카오페이", "토스", "포인트", "달력", "캘린더", "굿즈", "피규어", "도서", "책"}
+
+
 def estimate_value(reward: str, detail: str = "") -> int:
-    """경품의 대표 가치(원)를 추정한다. 적힌 금액 > 단가표 > 기본값 순."""
+    """경품의 대표 가치(원)를 추정한다. 적힌 금액 > 제품 단가 > 기본값 순."""
     text = f"{reward} {detail}".lower()
     explicit = max_amount(text)
-    table = 0
+    specific = 0
+    generic = 0
     for keys, value in PRICE_TABLE:
-        if any(k in text for k in keys):
-            table = max(table, value)
-    if explicit or table:
-        return max(explicit, table)
-    return DEFAULT_VALUE
+        if not any(k in text for k in keys):
+            continue
+        if all(k in GENERIC_KEYS for k in keys):
+            generic = max(generic, value)
+        else:
+            specific = max(specific, value)
+    if explicit:
+        return max(explicit, specific)
+    return specific or generic or DEFAULT_VALUE
 
 
 def value_label(v: int) -> str:
