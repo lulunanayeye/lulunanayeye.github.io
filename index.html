@@ -69,6 +69,15 @@
   .search.has-value .clear{display:grid}
   .theme{border:1px solid var(--line);background:var(--surface);width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:17px;flex:none;transition:transform .15s}
   .theme:hover{transform:rotate(-12deg)}
+  .threads{
+    display:inline-flex;align-items:center;gap:7px;flex:none;height:42px;padding:0 15px;border-radius:12px;
+    font-size:13.5px;font-weight:800;letter-spacing:-.01em;white-space:nowrap;color:#fff;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    box-shadow:0 8px 18px -12px rgba(79,70,229,.85);transition:filter .15s,transform .15s;
+  }
+  .threads:hover{filter:brightness(1.08);transform:translateY(-1px)}
+  .threads:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .threads .ico{font-size:15px;line-height:1}
 
   /* ---------- hero ---------- */
   .hero{margin:22px 0 16px}
@@ -196,6 +205,12 @@
   .foot-in{padding:24px 20px 32px;font-size:12.5px;color:var(--ink-3);line-height:1.75}
   .foot-in b{color:var(--ink-2)}
   .foot-in .src{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+  .foot-threads{
+    display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:8px 13px;border-radius:10px;
+    border:1px solid var(--line);background:var(--surface-2);color:var(--ink-2);font-size:12.5px;font-weight:800;
+    transition:border-color .15s,color .15s;
+  }
+  .foot-threads:hover{border-color:var(--brand);color:var(--brand)}
 
   @media (max-width:860px){
     .hero-grid{align-items:flex-start}
@@ -208,7 +223,8 @@
     .top-in{height:auto;padding:12px 0;flex-wrap:wrap;gap:10px}
     .brand small{display:none}
     .search{order:3;flex:1 1 100%;max-width:none;margin:0}
-    .theme{order:2;margin-left:auto}
+    .threads{order:2;margin-left:auto;height:40px;padding:0 12px;font-size:13px}
+    .theme{order:3;margin-left:0}
     .hero{margin:16px 0 12px}
     .hero-card{padding:20px;border-radius:18px}
     .hero-count{font-size:34px}
@@ -242,6 +258,8 @@
       <input id="q" type="search" placeholder="기관명 · 이벤트명 · 경품 검색" aria-label="이벤트 검색" autocomplete="off">
       <button class="clear" id="clearQ" type="button" aria-label="검색어 지우기">✕</button>
     </div>
+    <a class="threads" href="https://www.threads.com/@start_coo" target="_blank" rel="noopener noreferrer"
+       aria-label="스레드 @start_coo 팔로우 (새 탭에서 열림)"><span class="ico" aria-hidden="true">🧵</span>@start_coo</a>
     <button class="theme" id="themeBtn" type="button" aria-label="다크 모드 전환">🌙</button>
   </div>
 </header>
@@ -316,6 +334,8 @@
       마감일·경품 내용은 원문 공지에서 한 번 더 확인하세요. 표시된 경품 가치는 사이트가 임의로 추정한 값입니다.
       표시된 정보는 수집 시점 기준이며, 주최 측 사정으로 변경되거나 조기 마감될 수 있습니다.
     </div>
+    <a class="foot-threads" href="https://www.threads.com/@start_coo" target="_blank" rel="noopener noreferrer"
+       aria-label="스레드 @start_coo 팔로우 (새 탭에서 열림)"><span aria-hidden="true">🧵</span>스레드 @start_coo 팔로우</a>
   </div>
 </footer>
 
