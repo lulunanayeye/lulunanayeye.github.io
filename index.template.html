@@ -324,7 +324,7 @@ const DATA = /*__EVENT_DATA__*/null;
 
 /* ---------------- 상태 ---------------- */
 const PAGE = 50;
-const AD_EVERY = 12;              // 목록 중간 광고를 끼워 넣을 간격
+const AD_AFTER = 25;              // 목록 중간 광고를 끼워 넣을 위치(첫 화면 기준)
 const state = { tab: 'all', sort: 'deadline_asc', q: '', shown: PAGE, open: new Set() };
 
 const events = (DATA && DATA.events ? DATA.events : []).map((e, i) => ({
@@ -453,9 +453,10 @@ function render() {
   const list = currentList();
   const slice = list.slice(0, state.shown);
   const parts = [];
+  const adAt = Math.min(AD_AFTER, Math.floor(slice.length / 2));
   slice.forEach((e, idx) => {
     parts.push(itemHTML(e));
-    if ((idx + 1) % AD_EVERY === 0 && idx + 1 < slice.length) parts.push(adRowHTML());
+    if (idx + 1 === adAt && slice.length > 6) parts.push(adRowHTML());
   });
   $('#list').innerHTML = parts.join('');
   $('#empty').hidden = list.length !== 0;
