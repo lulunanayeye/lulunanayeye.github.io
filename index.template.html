@@ -14,7 +14,7 @@
     --bg:#f5f6fa; --surface:#ffffff; --surface-2:#f8f9fc; --line:#e6e8f0;
     --ink:#14161f; --ink-2:#4b5163; --ink-3:#858ba0;
     --brand:#4f46e5; --brand-2:#7c3aed; --brand-soft:#eef0ff;
-    --hot:#e11d48; --hot-soft:#ffe9ee;
+    --hot:#e11d48; --hot-soft:#ffe9ee; --hot-line:#f7c6d1;
     --warm:#ea580c; --warm-soft:#fff0e4;
     --ok:#0f9d58;
     --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px -12px rgba(16,24,40,.18);
@@ -25,7 +25,7 @@
     --bg:#0d0f16; --surface:#161923; --surface-2:#1c2030; --line:#282d3d;
     --ink:#eef1f8; --ink-2:#b3b9cc; --ink-3:#7c8399;
     --brand:#8b8cf9; --brand-2:#b78bfa; --brand-soft:#232544;
-    --hot:#ff5c7a; --hot-soft:#3a1721;
+    --hot:#ff5c7a; --hot-soft:#3a1721; --hot-line:#5a2432;
     --warm:#ff9d5c; --warm-soft:#38220f;
     --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 28px -16px rgba(0,0,0,.7);
     --shadow-lg:0 20px 44px -22px rgba(0,0,0,.85);
@@ -149,7 +149,7 @@
     transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
   }
   .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--brand)}
-  .card.urgent{border-color:var(--hot)}
+  .card.urgent{border-color:var(--hot-line)}
   .card.urgent::before{
     content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;
     background:linear-gradient(var(--hot),var(--warm));
@@ -207,6 +207,7 @@
   }
   .go:hover{filter:brightness(1.08);transform:translateX(1px)}
 
+  [hidden]{display:none!important}
   .empty{
     text-align:center;padding:70px 20px;border:1px dashed var(--line);border-radius:18px;
     background:var(--surface);color:var(--ink-2);
@@ -445,7 +446,7 @@ function render() {
   $('#empty').hidden = list.length !== 0;
   $('#shownCount').textContent = list.length;
   $('#moreWrap').hidden = list.length <= state.shown;
-  $('#moreBtn').textContent = `더 보기 (${list.length - state.shown}개 남음)`;
+  $('#moreBtn').textContent = `더 보기 (${Math.max(0, list.length - state.shown)}개 남음)`;
   $('#resetBtn').hidden = state.tab === 'all' && !state.q;
 
   const tabName = { all: '', soon: '· 마감임박(D-3)', high: '· 고액 경품', form: '· 설문·웹폼', insta: '· 인스타그램', yt: '· 유튜브' }[state.tab];

@@ -407,6 +407,10 @@ def similar(a: str, b: str) -> bool:
     return len(inter) >= 2 or (len(inter) >= 1 and len(inter) / min(len(ta), len(tb)) >= 0.6)
 
 
+def title_tokens(s: str) -> set[str]:
+    return {t for t in re.split(r"[\s·,\-—/()']+", s or "") if len(t) >= 2}
+
+
 def merge() -> tuple[list[dict], dict]:
     hot = load_hotdeal()
     wani = load_wani()
@@ -437,8 +441,11 @@ def merge() -> tuple[list[dict], dict]:
         if target:
             enriched += 1
             target["source"] = "핫딜헌터·와니와지니"
-            if not target["title"]:
+            # 같은 링크에 와니 항목이 여러 개 걸릴 때는 경품이 가장 비슷한 항목의 제목을 쓴다.
+            score = len(title_tokens(w["reward"]) & title_tokens(target["reward"]))
+            if not target["title"] or score > target.get("_title_score", -1):
                 target["title"] = w["title"]
+                target["_title_score"] = score
             if w["deadline"] and not target["deadline"]:
                 target["deadline"] = w["deadline"]
                 target["deadline_label"] = w["deadline_label"]
