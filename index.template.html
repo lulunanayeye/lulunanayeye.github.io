@@ -223,8 +223,8 @@
     .top-in{height:auto;padding:12px 0;flex-wrap:wrap;gap:10px}
     .brand small{display:none}
     .search{order:3;flex:1 1 100%;max-width:none;margin:0}
-    .threads{order:2;margin-left:auto;height:40px;padding:0 12px;font-size:13px}
-    .theme{order:3;margin-left:0}
+    .threads{order:2;margin-left:8px;height:38px;padding:0 11px;font-size:12.5px;gap:5px}
+    .theme{order:2;margin-left:auto}
     .hero{margin:16px 0 12px}
     .hero-card{padding:20px;border-radius:18px}
     .hero-count{font-size:34px}
@@ -242,6 +242,10 @@
     .foot-in{padding:22px 14px 30px}
     .gridless{grid-template-columns:1fr}
   }
+  @media (max-width:380px){
+    .threads{padding:0 10px}
+    .threads .txt{display:none}
+  }
   @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -258,9 +262,9 @@
       <input id="q" type="search" placeholder="기관명 · 이벤트명 · 경품 검색" aria-label="이벤트 검색" autocomplete="off">
       <button class="clear" id="clearQ" type="button" aria-label="검색어 지우기">✕</button>
     </div>
-    <a class="threads" href="https://www.threads.com/@start_coo" target="_blank" rel="noopener noreferrer"
-       aria-label="스레드 @start_coo 팔로우 (새 탭에서 열림)"><span class="ico" aria-hidden="true">🧵</span>@start_coo</a>
     <button class="theme" id="themeBtn" type="button" aria-label="다크 모드 전환">🌙</button>
+    <a class="threads" href="https://www.threads.com/@start_coo" target="_blank" rel="noopener noreferrer"
+       aria-label="스레드 @start_coo 팔로우 (새 탭에서 열림)"><span class="ico" aria-hidden="true">🧵</span><span class="txt">@start_coo</span></a>
   </div>
 </header>
 
