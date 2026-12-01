@@ -33,6 +33,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 150000,
+   "reward_value_label": "약 15만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "고객센터에 기대되는 점 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 100
@@ -54,6 +61,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "2026년 12월 3일 공지사항 게시, 12월 4일 발송",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "한국콘텐츠진흥원 공지의 설문 참여하기 링크(네이버 폼) 접속",
+    "공공데이터 수요조사 응답 후 휴대전화 번호 입력·제출"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -69,12 +82,18 @@
    "d_day": "D-0",
    "d_num": 0,
    "type": "설문·웹폼",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "문화포털 문화초대이벤트에서 원하는 초대 일시 선택 → 기대평 댓글 작성 후 응모",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=407725",
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 2일 문화포털 당첨자발표",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택",
+    "기대평 댓글 작성 후 응모하기"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -90,12 +109,18 @@
    "d_day": "D-0",
    "d_num": 0,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "@womenfund 팔로우, 게시물 좋아요 → 나에게 온빛이 되어준 대상과 메시지를 댓글로 작성",
    "url": "https://www.instagram.com/p/Df3ptq9PCU7/",
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 4일 DM 안내",
    "verified_at": "2026-11-23",
+   "reward_value": 60000,
+   "reward_value_label": "약 6만원",
+   "steps": [
+    "@womenfund 팔로우, 게시물 좋아요",
+    "나에게 온빛이 되어준 대상과 메시지를 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -117,6 +142,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 4일 무음모드ON 인스타그램",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "프로필 링크의 캠페인 페이지에서 음주 기회비용 계산기 사용 후 결과 카드 저장",
+    "결과 카드를 #음주기회비용계산기 #절주하고기부하자 해시태그와 함께 인스타 피드에 게시",
+    "프로필 링크의 이벤트폼 입력"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -138,6 +170,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 8일 인스타 스토리·대한민국 정부 네이버 블로그",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@gov_korea 팔로우, 영상 좋아요",
+    "영상 감상평과 국가정상화 프로젝트 응원 메시지 댓글"
+   ],
    "high_value": false,
    "amount": 3000,
    "order": 100
@@ -159,6 +197,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 2일",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@sonicthehedgehogkr 팔로우",
+    "이벤트 게시물 리포스트",
+    "게시물에 댓글"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -180,6 +225,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 8일 인스타 스토리·대한민국 정부 네이버 블로그",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "대한민국정부 인스타그램 팔로우, 영상 좋아요",
+    "영상 감상평과 정확한 내용량 표시가 중요한 상품, 그 이유를 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 3000,
    "order": 100
@@ -201,6 +252,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 8일 인스타 스토리·대한민국 정부 네이버 블로그",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@gov_korea 팔로우, 영상 좋아요",
+    "영상 감상평과 국가정상화 프로젝트가 반가운 이유 댓글"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -222,6 +279,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 2일 피드 게시·개별 DM",
    "verified_at": "2026-11-24",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "@cj.heritage1 팔로우",
+    "청주무형유산전수교육관 도로명 주소를 게시물 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -243,6 +306,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 3일",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "대한민국 구석구석 'DMZ 평화관광 테마관 운영 만족도 조사' 이벤트 페이지에서 테마관 둘러보기",
+    "이벤트 참여하기 버튼의 네이버폼 설문 작성 후 경품 받을 개인정보 입력"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -264,6 +333,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "늙크크 지수 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -285,6 +361,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 25000,
+   "reward_value_label": "약 2만 5천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "겨울에 실천할 나눔 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -306,6 +389,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "나만의 하루 선택 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -327,6 +417,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "한방패밀리 작품 응원하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -348,6 +445,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "김장 재료 천일염 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -369,6 +473,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "여성폭력방지 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -390,6 +501,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "SNS 만족도 조사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -411,6 +529,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "518 역사퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -432,6 +557,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "SNS 최우수상 축하 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -453,6 +585,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "SNS 수상 축하하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -474,6 +613,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "취업지원 소식 공유하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -489,12 +635,19 @@
    "d_day": "D-0",
    "d_num": 0,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "구성품 이름 맞히기",
    "url": "https://www.instagram.com/p/DgG3FHZo7UD",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "구성품 이름 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -516,6 +669,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "수능 후 버킷리스트 쓰기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -537,6 +697,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "실천하고 싶은 습관 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -558,6 +725,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "하나손해보험 OX 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -579,6 +753,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "올해의 수상작 선정하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -600,6 +781,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "항공사전 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -621,6 +809,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 60000,
+   "reward_value_label": "약 6만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "영상 감상 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -642,6 +837,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "옥천 관광브랜드 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -663,6 +865,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "올해의 잘산템 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -684,6 +893,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "나의 투자 고민 댓글로 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -705,6 +921,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "관광발전지수 순위 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -726,6 +949,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "박람회 기대평 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -747,6 +977,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "사랑애서포터즈 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -768,6 +1005,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "제주관광 SNS 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 20000,
    "order": 100
@@ -789,6 +1033,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 25000,
+   "reward_value_label": "약 2만 5천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "원하는 선물 잡고 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -804,12 +1055,19 @@
    "d_day": "D-0",
    "d_num": 0,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "먹고픈 맛 댓글 남기기",
    "url": "https://www.instagram.com/p/DgHkdkMKZov",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "먹고픈 맛 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -831,6 +1089,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "아이디어 생중계 투표하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -852,6 +1117,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "기관털기 영상 감상평 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -873,6 +1145,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "새 슬로건 빈칸 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -894,6 +1173,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 4일 인스타그램 스토리 공지·개별 연락",
    "verified_at": "2026-11-23",
+   "reward_value": 100000,
+   "reward_value_label": "약 10만원",
+   "steps": [
+    "수험생에게 도박 대신 새로운 도전 활동을 추천하거나 수험생은 앞으로의 도전 활동을 작성",
+    "네이버폼에 참여 내용 제출",
+    "이벤트 게시물 공유"
+   ],
    "high_value": true,
    "amount": 100000,
    "order": 100
@@ -915,6 +1201,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 600000,
+   "reward_value_label": "약 60만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "별내자이 더스타 이그제큐티브 공유하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 100
@@ -936,6 +1229,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 2000000,
+   "reward_value_label": "약 200만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "산타 글자 찾기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 100
@@ -957,6 +1257,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "모두의 광장 로그인 후 투표·설문 등 한 가지 참여",
+    "이벤트 설문에 개편 소감을 적어 제출"
+   ],
    "high_value": false,
    "amount": 50000,
    "order": 22
@@ -978,6 +1284,12 @@
    "source": "핫딜헌터",
    "announcement": "2026년 12월 31일 전 당첨자 개별 발송",
    "verified_at": "2026-11-23",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "대구시 폭염 대응 시민 의견조사(talk.daegu.go.kr) 접속",
+    "개인정보 동의 후 설문 참여"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -999,6 +1311,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "개별 문자 안내",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "게시물 댓글에 앞으로 이루고 싶은 목표 작성",
+    "마더텅 인스타그램(@mothertbook) 팔로우, 게시물 좋아요",
+    "프로필 링크 구글폼 작성(수험생은 수험표 인증)"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -1020,6 +1339,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "프로필 링크에서 캠페인 디지털SOS 미션 참여",
+    "결과 페이지 캡처",
+    "구글폼에 캡처 이미지 제출"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1041,6 +1367,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 게시물 댓글로 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "@christmas_kettle 팔로우",
+    "프로필 링크(forms.gle/oEQWH8wycQZY2UKUA)의 개인정보 동의서 구글폼 작성",
+    "이벤트 게시물에 '참여완료' 댓글과 좋아요"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1062,6 +1395,11 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-23",
+   "reward_value": 25000,
+   "reward_value_label": "약 2만 5천원",
+   "steps": [
+    "@bucheonarts 프로필 링크의 SNS 채널 만족도 조사 응답폼 제출"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1083,6 +1421,11 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "네이버폼(naver.me/FM97d2E9) 2026년 하반기 홍보 만족도 설문 응답 후 제출"
+   ],
    "high_value": false,
    "amount": 50000,
    "order": 100
@@ -1098,12 +1441,18 @@
    "d_day": "D-1",
    "d_num": 1,
    "type": "설문·웹폼",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택 → 기대평 댓글 작성 후 응모하기",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=393376",
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 3일 문화포털 당첨자발표",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택",
+    "기대평 댓글 작성 후 응모하기"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1119,12 +1468,18 @@
    "d_day": "D-1",
    "d_num": 1,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "한끼애 공식 계정(@hansung1963) 팔로우 → 콩자반·명이나물·간장깻잎·연근조림 중 김장 김치 옆 최애 반찬 하나와 이유를 댓글로 작성",
    "url": "https://www.instagram.com/p/Df5wBvUkquy/",
    "source": "핫딜헌터·와니와지니",
    "announcement": "공식 계정 DM 개별 안내",
    "verified_at": "2026-11-23",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "한끼애 공식 계정(@hansung1963) 팔로우",
+    "콩자반·명이나물·간장깻잎·연근조림 중 김장 김치 옆 최애 반찬 하나와 이유를 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1146,6 +1501,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 개별 DM",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "한국장례문화진흥원 인스타그램(@kfcpi_official) 팔로우",
+    "이벤트 게시물 좋아요",
+    "후보 카드뉴스 3개 중 가장 기억에 남는 번호와 이유를 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -1167,6 +1529,11 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일",
    "verified_at": "2026-11-23",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "이벤트 게시물에 윌라스토리 수상 축하 댓글 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1188,6 +1555,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 스토리 공지·개별 DM",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@samcheokeu 인스타그램 팔로우",
+    "이벤트 게시물 좋아요",
+    "수험생 응원 메시지를 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -1209,6 +1583,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 4일",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "경북나드리 공식 SNS 채널 팔로우(인스타그램·블로그·유튜브·페이스북)",
+    "경북 북부권 11개 시군 중 인상 깊은 관광지 1곳 선정",
+    "게시물 QR코드의 네이버폼에 추천 관광지와 이유 제출"
+   ],
    "high_value": false,
    "amount": 50000,
    "order": 100
@@ -1230,6 +1611,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 4일",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "구글폼에서 내 최애 한강청 영상 고르기",
+    "한강유역환경청 유튜브(@hgman_tv) 구독 후 캡처본 인증"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -1251,6 +1638,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 7일 댓글 발표",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "내 마음의 브레이크 테스트 참여(poomang.com)",
+    "@kangwonland_klacc 팔로우",
+    "게시물 댓글에 테스트 결과 캡처 인증"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -1272,6 +1666,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 7일",
    "verified_at": "2026-11-24",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "@zigzag_korea 팔로우",
+    "이미지에서 가장 먼저 보이는 3글자 댓글"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1293,6 +1693,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "2026년 12월 4일 예정",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "유튜브 '생명사랑 마음이음 방송' 채널의 합창단 영상과 인터뷰 영상 시청",
+    "두 영상에 위로·공감·희망의 댓글 작성",
+    "구글폼에 개인정보 동의와 이름·연락처를 적어 참여 인증"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -1314,6 +1721,12 @@
    "source": "핫딜헌터",
    "announcement": "2026년 12월 9일 굿잡광양 공지사항",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "굿잡광양 이용 현황 및 만족도 조사 네이버폼 응답",
+    "굿잡광양 일반회원 가입(경품은 회원가입자만 지급)"
+   ],
    "high_value": false,
    "amount": 6800,
    "order": 100
@@ -1329,12 +1742,19 @@
    "d_day": "D-1",
    "d_num": 1,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "인스타 이벤트 게시물 참여 후 원문 안내대로 응모",
    "url": "https://www.instagram.com/p/Df8WWAUEsFx",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "상주쌀 학력평가 10문제 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1356,6 +1776,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "청년문화예술패스 추천 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1377,6 +1804,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "우수시책 5개 뽑기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 50000,
    "order": 100
@@ -1398,6 +1832,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "컨퍼런스 응원 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1419,6 +1860,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "사격 밸런스게임 선택 이유 쓰기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1440,6 +1888,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "인터뷰 영상 빈칸퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1461,6 +1916,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "기관과 SNS 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1482,6 +1944,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "아세안 여행글 읽고 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1497,12 +1966,19 @@
    "d_day": "D-1",
    "d_num": 1,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "인스타 팔로우하기",
    "url": "https://www.instagram.com/p/DgJTNPRh4re",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "인스타 팔로우하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1524,6 +2000,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "수변도시 10자 기대평 쓰기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1545,6 +2028,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "판로지원 인지도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1566,6 +2056,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "쌀 캠페인 설문 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1587,6 +2084,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 60000,
+   "reward_value_label": "약 6만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "친구소환 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1608,6 +2112,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "홍보채널 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1629,6 +2140,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "한국마사회 우수사례 투표하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1650,6 +2168,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "테라솔 P 영상 감상하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1671,6 +2196,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "디지털 중기예보 댓글 작성하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1692,6 +2224,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "기숙사 시절 재미있는 에피소드 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1713,6 +2252,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "행복한동행 영상 응원 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1734,6 +2280,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 6000,
+   "reward_value_label": "약 6,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "부천페이 변경 소문내기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1755,6 +2308,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "쇼핑스타일 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1776,6 +2336,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "일상을 지켜준 순간 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1797,6 +2364,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "미소개 식재료 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -1812,12 +2386,19 @@
    "d_day": "D-1",
    "d_num": 1,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "네글자 세제 이름 맞히기",
    "url": "https://www.instagram.com/p/DgJXK3cPVyF",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "네글자 세제 이름 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1839,6 +2420,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "경북봐야지 만족도 조사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1860,6 +2448,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "코오롱송 감상평 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1881,6 +2476,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "영상 보고 4행시 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1896,12 +2498,19 @@
    "d_day": "D-1",
    "d_num": 1,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "김장재료 조합 댓글 남기기",
    "url": "https://www.instagram.com/p/DgPQEtKPUED",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "김장재료 조합 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1923,6 +2532,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "통장 오픈 조건 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1944,6 +2560,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "친환경 기업명 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1965,6 +2588,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "새해 다짐 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -1986,6 +2616,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "이모티콘 고르기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2007,6 +2644,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 11일 개별 안내 예정",
    "verified_at": "2026-11-23",
+   "reward_value": 900000,
+   "reward_value_label": "약 90만원",
+   "steps": [
+    "프로필 링크 구글폼에서 수출 퀴즈 풀기",
+    "퀴즈 게시물을 SNS에 공유하고 캡처를 폼에 제출"
+   ],
    "high_value": true,
    "amount": 200000,
    "order": 11
@@ -2028,6 +2671,12 @@
    "source": "핫딜헌터",
    "announcement": "12월 둘째 주 당첨자 개별 안내",
    "verified_at": "2026-11-24",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "KYCI 국민소통 우수사례 투표 페이지에서 13개 소통사례를 토너먼트 방식으로 골라 투표",
+    "투표 완료 화면의 경품 응모하기에서 휴대폰 번호 입력"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2043,12 +2692,18 @@
    "d_day": "D-2",
    "d_num": 2,
    "type": "설문·웹폼",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "문화포털 문화초대이벤트에서 관람 일시 선택 → 기대평 댓글 쓰고 응모하기 (문화포털 회원가입 필요)",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=409024",
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 4일 문화포털 당첨자발표",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택",
+    "기대평 댓글 작성 후 응모하기"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2064,12 +2719,18 @@
    "d_day": "D-2",
    "d_num": 2,
    "type": "설문·웹폼",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택 → 기대평 댓글 작성 후 응모하기",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=387747",
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 4일 문화포털 당첨자발표",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택",
+    "기대평 댓글 작성 후 응모하기"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2085,12 +2746,18 @@
    "d_day": "D-2",
    "d_num": 2,
    "type": "설문·웹폼",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택 → 기대평 댓글 작성 후 응모하기",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=384395",
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 4일 문화포털 당첨자발표",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택",
+    "기대평 댓글 작성 후 응모하기"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2112,6 +2779,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 7일 개별 DM",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@local100_official 팔로우",
+    "게시물 좋아요",
+    "나는 어떤 로컬 여행자인지 확인하고 댓글 남기기"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -2133,6 +2807,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "2026년 12월 8일",
    "verified_at": "2026-11-23",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "한화솔루션 케미칼 부문 유튜브 채널 구독",
+    "기술마스터 Geni/US 우은지 프로 영상에 \"연구원에게 가장 필요한 능력\" 댓글 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2154,6 +2834,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 7일",
    "verified_at": "2026-11-23",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "한국식품안전관리인증원 유튜브에서 「똑똑! 방문해썹 (주)성신비엔에프」 편 시청하고 좋아요",
+    "영상에 응원 댓글 작성",
+    "네이버폼에 캡처본 인증"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2175,6 +2862,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 10일 댓글 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "하남문화재단 인스타그램(@hnartcenter) 팔로우",
+    "프로필 링크의 SNS 만족도 조사 참여",
+    "댓글로 참여 완료 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2196,6 +2890,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 10일 개별 문자·블로그·인스타그램",
    "verified_at": "2026-11-23",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "식약처 블로그 이벤트 글에서 영양표시 보는 법 확인",
+    "구글폼에서 퀴즈 정답과 개인정보 입력 후 제출"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -2217,6 +2917,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 5일 유튜브 커뮤니티 탭",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "거창군 유튜브 채널 구독, 영상 좋아요",
+    "이벤트 영상에 친구나 지인에게 거창군을 소개하는 댓글(명소·맛집 등 자유)"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -2238,6 +2944,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-24",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "@djyvc0924 팔로우, 이벤트 게시물 좋아요",
+    "이미지 속 숨은 청활이 개수 찾기",
+    "구글폼에 정답·이름·연락처 제출"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2259,6 +2972,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-24",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "2026년 대국민 경륜·경정 건전화 공모전 소식을 본인 SNS에 공유(인스타그램·블로그 권장)",
+    "씽유 이벤트 페이지에 공유한 게시물 URL을 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2280,6 +2999,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 7일 개별 통보",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "국가법령정보센터에서 법령 검색 후 상단 '한눈보기' 기능 확인",
+    "모아폼 설문(객관식 23개, 주관식 5개) 응답 후 제출"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -2301,6 +3026,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 8일 개별 안내",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@mfdskorea 팔로우",
+    "'김장의 조건' 숏폼 영상 시청 후 좋아요",
+    "안내 게시물이 아닌 숏폼 게시글 댓글로 우리 집 김장 꿀팁과 새로 알게 된 김장 안전 수칙 작성"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -2322,6 +3054,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "사진 속 김치 이름 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2343,6 +3082,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "템플스테이 SNS 만족도 조사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2364,6 +3110,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "응원의 메시지 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2385,6 +3138,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "올해 이뤄낸 일 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2406,6 +3166,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "대구시 SNS 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2427,6 +3194,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "최애 케이크 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 50000,
    "order": 100
@@ -2448,6 +3222,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "곡성 사찰여행 영상 감상평 쓰기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2469,6 +3250,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "여농티비 구독자 애칭 짓기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2490,6 +3278,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "해경 체험영상 명장면 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2511,6 +3306,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "김밥 레시피 친구태그하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2532,6 +3334,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "숨은 의회용어 찾기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2553,6 +3362,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "포럼 개최 대학 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2574,6 +3390,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "제조혁신 블로그 이웃 맺기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2595,6 +3418,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "남구 웹드라마 시청하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2616,6 +3446,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "청소년 영상 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2637,6 +3474,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "폭력예방 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2658,6 +3502,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "가게 이름 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -2679,6 +3530,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "평생교육 홍보 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -2700,6 +3558,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 6000,
+   "reward_value_label": "약 6,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "반도체 감상평 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2721,6 +3586,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "선수촌 개촌연도 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2742,6 +3614,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "SNS 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2763,6 +3642,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "SNS 두곳 구독 인증하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -2784,6 +3670,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "굿파트너2 방송퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2799,12 +3692,19 @@
    "d_day": "D-2",
    "d_num": 2,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "틀린 그림 찾기",
    "url": "https://www.instagram.com/p/DgL3_NyiONS",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "틀린 그림 찾기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2820,12 +3720,19 @@
    "d_day": "D-2",
    "d_num": 2,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "수상 순위 맞히기",
    "url": "https://www.instagram.com/p/DgPWFVphNnr",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "수상 순위 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2847,6 +3754,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 400000,
+   "reward_value_label": "약 40만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "좀비 이행시 짓고 밸런스게임 하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 100
@@ -2868,6 +3782,13 @@
    "source": "핫딜헌터",
    "announcement": "2026년 12월 11일(유튜브 커뮤니티)",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "별바다부산 유튜브 채널 구독",
+    "스트릿 페스타 이벤트 쇼츠(youtube.com/shorts/dnUUPP3tTpw) 시청 후 좋아요",
+    "하반기 스트릿 페스타 날짜 정답과 참여 정보를 구글폼(forms.gle/DvxpYZokAdFbMBQY8)에 제출"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -2889,6 +3810,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 10일~16일 경품 발송",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "광주시의회 유튜브 채널 구독 후 캡처",
+    "제10대의회 전반기 홍보영상 시청 후 응원 댓글",
+    "네이버폼(naver.me/FiPVKqzW)에 인증샷과 응모 정보 제출"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -2910,6 +3838,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "2026년 12월 18일 예정, 경기도청 홈페이지 이벤트 소식 게시",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "경기도청 이벤트 소식 게시글의 만족도 조사 참여하기 버튼 선택(survey.gg.go.kr)",
+    "23개 문항 응답 후 제출"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -2931,6 +3865,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 개별 DM",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@gyeongsan_smartcity 팔로우",
+    "게시물 마지막 장 포스터를 캡처해 내 계정 피드에 지정 해시태그와 업로드",
+    "게시물 댓글에 참여 완료 작성"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -2946,12 +3887,18 @@
    "d_day": "D-3",
    "d_num": 3,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "금산군청 인스타그램(@geumsangun_official) 프로필 링크의 구글폼 설문 작성 → 구글폼 제출",
    "url": "https://www.instagram.com/p/Df9ZF_VGfpY/",
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 10일",
    "verified_at": "2026-11-23",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "금산군청 인스타그램(@geumsangun_official) 프로필 링크의 구글폼 설문 작성",
+    "구글폼 제출"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -2973,6 +3920,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-23",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "@nemc_egen 프로필 링크트리에서 만족도 조사 구글폼 열기",
+    "설문 응답 후 응모 정보 입력해 제출"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -2994,6 +3947,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 백호돌이TV 유튜브 커뮤니티",
    "verified_at": "2026-11-24",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "백호돌이TV 유튜브 채널 구독 후 구독 화면 캡처",
+    "설문 링크(forms.gle/5CRQYiofuZKEnjq9A)에서 채널 만족도 설문(약 3~5분) 작성 후 구독 캡처와 함께 제출",
+    "만족도 조사 쇼츠 영상(youtube.com/shorts/9xRWtvc10Cs)에 '참여 완료' 댓글"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -3015,6 +3975,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "구글폼 이용만족도 및 욕구조사 응답",
+    "마지막에 이벤트 참여 선택, 개인정보 동의 후 휴대폰 번호 입력"
+   ],
    "high_value": false,
    "amount": 4500,
    "order": 100
@@ -3036,6 +4002,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일",
    "verified_at": "2026-11-24",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "식약처 인스타그램 프로필 링크의 네이버폼에서 튼튼먹거리 매장 설문 참여",
+    "경품 발송용 개인정보 입력 후 최종 제출"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -3057,6 +4029,12 @@
    "source": "핫딜헌터",
    "announcement": "12월 초 온책방 공지사항·개별 안내",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "온책방 회원가입·로그인",
+    "구글폼에 온책방 아이디와 올해 온책방에서 읽은 책 1권, 추천 이유 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3078,6 +4056,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "당첨자 개별 통보",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "모두의 광장 설문조사참여 '국민과 함께 만드는 복권 홍보' 열기",
+    "로그인 후 복권 홍보에 대한 생각과 아이디어를 설문에 작성"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -3099,6 +4083,12 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "구글폼에 시민열린마루 홈페이지 이용 불편사항·개선의견과 이름·휴대폰 번호를 적어 제출(동백전 정책지원금 2만원 20명)",
+    "또는 부산시 시민열린마루(www.busan.go.kr/siminopen) 시민생각에서 정책 아이디어 제안이나 다른 제안에 공감·댓글(편의점 모바일 상품권 1만원 50명)"
+   ],
    "high_value": false,
    "amount": 20000,
    "order": 100
@@ -3120,6 +4110,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 11일",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "국민생각함의 국토안전관리원 수도권지역본부 축구장 3부제 운영시간 선호도 투표 열기",
+    "로그인과 본인인증 후 세 가지 운영시간 안 중 하나에 투표",
+    "이벤트 참여 개인정보 동의 후 이름·연락처 입력"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -3141,6 +4138,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 14시 강릉시 홈페이지 공지사항",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "강릉시 홈페이지 만족도 설문조사(2026년 대표홈페이지 이용실태 및 만족도) 열기",
+    "20문항 응답 후 이벤트 참여에 체크하고 성명·휴대폰 번호 입력해 등록"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -3162,6 +4165,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 7일 당첨자 선정, 12월 8일 개별 발송",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "초성퀴즈(ㅂ ㅇ ㅇ ㅇ ㅎ, 빛의 혁명 2주년 기념행사를 주관하는 위원회 이름) 풀기",
+    "빛의위원회 카카오톡 채널 친구 추가 또는 공식 블로그 이웃 추가 후 완료 화면 캡처",
+    "참여폼에 정답과 인증 캡처 제출"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -3183,6 +4193,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "영상 시청 소감 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3204,6 +4221,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "장애인체육대회 종목 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3225,6 +4249,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "건강증진 SNS 설문 응답하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3240,12 +4271,19 @@
    "d_day": "D-3",
    "d_num": 3,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "인스타 이벤트 게시물의 퀴즈 참여",
    "url": "https://www.instagram.com/p/DgEll2bj3xt",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "축평원 콘텐츠 퀴즈 3개 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3267,6 +4305,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "담양군의회 행정사무감사 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3288,6 +4333,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "보건복지데이터포털 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3309,6 +4361,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "클립 영상 감상평 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3330,6 +4389,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "천년동안 검색 인증하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3351,6 +4417,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 60000,
+   "reward_value_label": "약 6만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "숨은 슬로건 찾기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3372,6 +4445,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "용산 자치이음 페스타 우승팀 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3393,6 +4473,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "홈페이지 서비스 만족도 조사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3414,6 +4501,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "홍보효과 설문조사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3435,6 +4529,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "성장유형 테스트하고 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3456,6 +4557,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "최애 건강 콘텐츠 뽑기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3471,12 +4579,19 @@
    "d_day": "D-3",
    "d_num": 3,
    "type": "설문·웹폼",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "타슈 800만건 달성 행사 참여하기",
    "url": "https://bike.tashu.or.kr/noticeDetail.do?seq=45",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "타슈 800만건 달성 행사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3498,6 +4613,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "보도자료 인포그래픽 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3519,6 +4641,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 6000,
+   "reward_value_label": "약 6,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "의정부 SNS 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3540,6 +4669,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "이즐카드 출시 소식 공유하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3561,6 +4697,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-29",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "영상퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -3582,6 +4725,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "국가유산의 날 축하하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -3603,6 +4753,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "홈페이지 만족도 조사하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -3624,6 +4781,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "소형모듈원자로 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3645,6 +4809,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "재정경제부 초성 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3666,6 +4837,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "조합소식 함께 볼 친구태그하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3687,6 +4865,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "여행혜택 골라 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 50000,
    "order": 100
@@ -3702,12 +4887,19 @@
    "d_day": "D-3",
    "d_num": 3,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "폰 내려놓고 싶은 순간 댓글 남기기",
    "url": "https://www.instagram.com/p/DgPMShsj1Qp",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "폰 내려놓고 싶은 순간 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3723,12 +4915,19 @@
    "d_day": "D-3",
    "d_num": 3,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "겨울 필수템 댓글 남기기",
    "url": "https://www.instagram.com/p/DgT0F1As7ag",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "겨울 필수템 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3750,6 +4949,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "숏박스 영상 소감 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3765,12 +4971,19 @@
    "d_day": "D-3",
    "d_num": 3,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "새해 소망 댓글 남기기",
    "url": "https://www.instagram.com/p/DgL0gSEuofY",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "새해 소망 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3792,6 +5005,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "부천시 10대 뉴스 투표하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3807,12 +5027,19 @@
    "d_day": "D-3",
    "d_num": 3,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "연기감지기 설치할 곳 적기",
    "url": "https://www.instagram.com/p/DgO9DdxEreX",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "연기감지기 설치할 곳 적기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3834,6 +5061,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "연말에 하고 싶은 일 적기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3855,6 +5089,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "화성 겨울 여행지 추천하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3876,6 +5117,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "SNS 만족도 조사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3897,6 +5145,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 6000,
+   "reward_value_label": "약 6,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "세 단어 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3918,6 +5173,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "아이키움 만족도 조사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3933,12 +5195,19 @@
    "d_day": "D-3",
    "d_num": 3,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "전시 기대평 남기고 게시물 공유하기",
    "url": "https://www.instagram.com/p/DgPTs-OI0Rt",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "전시 기대평 남기고 게시물 공유하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3960,6 +5229,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 맥스포츠 인스타 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "@maxports_official 팔로우",
+    "초성퀴즈 게시물에 정답 댓글(H리그 생중계 채널명)"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3981,6 +5256,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "청양군 새해소망 적기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -3996,12 +5278,19 @@
    "d_day": "D-4",
    "d_num": 4,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "겨울 제철요리 댓글 남기기",
    "url": "https://www.instagram.com/p/DgWLdxZSMA4",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "겨울 제철요리 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4023,6 +5312,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "다섯글자 빈칸 퀴즈 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4038,12 +5334,19 @@
    "d_day": "D-4",
    "d_num": 4,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "갖고 싶은 화장품 댓글 남기기",
    "url": "https://www.instagram.com/p/DgRp8y8q0gw",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "갖고 싶은 화장품 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4065,6 +5368,11 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 8일 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 100000,
+   "reward_value_label": "약 10만원",
+   "steps": [
+    "프로필 링크에서 뉴스레터 파도파도 만족도 조사 참여"
+   ],
    "high_value": true,
    "amount": 100000,
    "order": 100
@@ -4086,6 +5394,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 14일 개별 문자",
    "verified_at": "2026-11-23",
+   "reward_value": 1300000,
+   "reward_value_label": "약 130만원",
+   "steps": [
+    "바자 홈페이지 회원가입 후 로그인",
+    "이벤트 페이지에서 바자 덕력고사 문제를 풀고 제출"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 100
@@ -4107,6 +5421,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 21일 경품 발송(별도 발표 없음)",
    "verified_at": "2026-11-23",
+   "reward_value": 100000,
+   "reward_value_label": "약 10만원",
+   "steps": [
+    "@tmdf_story 팔로우",
+    "프로필 링크의 2026 청년상인 홍보 설문조사 끝까지 응답 후 제출"
+   ],
    "high_value": true,
    "amount": 100000,
    "order": 100
@@ -4128,6 +5448,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "경기관광 플랫폼 이벤트 페이지에서 설문조사 참여하기",
+    "모든 문항을 작성해 제출"
+   ],
    "high_value": false,
    "amount": 50000,
    "order": 8
@@ -4149,6 +5475,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 발표 예정",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@jeonbukstar 퀴즈 게시물에 정답과 응원 댓글",
+    "댓글 화면 캡처를 프로필 링크 네이버 폼에 제출"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 18
@@ -4170,6 +5502,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 14일 개별 안내",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "@hanwha_asset_official 팔로우",
+    "'사전 모의고사' 문항 페이지를 내 스토리로 공유",
+    "스티커·텍스트로 정답 표시 후 계정 태그해 업로드"
+   ],
    "high_value": false,
    "amount": 50000,
    "order": 100
@@ -4191,6 +5530,13 @@
    "source": "핫딜헌터",
    "announcement": "12월 14일 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "@koreanredcross 팔로우",
+    "프로필 링크의 SNS 만족도 조사 설문 참여(인스타 ID 입력)",
+    "이벤트 게시물에 '참여 완료' 댓글"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4212,6 +5558,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 7일 개별 DM",
    "verified_at": "2026-11-23",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "@medicakorea_official 팔로우",
+    "이벤트 게시물 좋아요",
+    "재미있는 술자리 에피소드를 댓글로 남기기"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4233,6 +5586,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "검단구청 공식 유튜브 채널 구독",
+    "구독 화면 캡처",
+    "인스타 프로필 링크의 유튜브 구독 이벤트 폼에 캡처 제출"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -4254,6 +5614,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "광산구 대표홈페이지 소통광산 > 설문조사 메뉴의 홈페이지 이용자 만족도 조사 접속",
+    "홈페이지 이용 실태·사용편의성 문항 응답"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -4275,6 +5641,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "행정안전부 대표 홈페이지 이용자 만족도 조사 구글폼 접속",
+    "홈페이지 만족도 문항 응답 후 제출"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -4290,12 +5662,18 @@
    "d_day": "D-5",
    "d_num": 5,
    "type": "설문·웹폼",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택 → 기대평 댓글 작성 후 응모하기",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=204025",
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 7일 문화포털 당첨자발표",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택",
+    "기대평 댓글 작성 후 응모하기"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4311,12 +5689,18 @@
    "d_day": "D-5",
    "d_num": 5,
    "type": "설문·웹폼",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택 → 기대평 댓글 작성 후 응모하기",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=400668",
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 7일 문화포털 당첨자발표",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택",
+    "기대평 댓글 작성 후 응모하기"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4338,6 +5722,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "2026년 12월 9일(정책브리핑 누리집 공지)",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "정책브리핑 뉴스레터 이벤트 페이지의 구독 설문조사 참여하기",
+    "5문항 설문, 성별·연령대 선택, 개인정보 동의 후 이름·휴대폰·이메일 입력"
+   ],
    "high_value": false,
    "amount": 50000,
    "order": 100
@@ -4359,6 +5749,14 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 8일",
    "verified_at": "2026-11-23",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "함평축제관광재단 인스타그램(@hp_festival) 팔로우",
+    "이벤트 게시물 좋아요",
+    "이모지 퀴즈 정답을 댓글로 작성",
+    "게시물 QR코드로 접속해 개인정보 제출"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4380,6 +5778,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 8일 이후 경품 발송",
    "verified_at": "2026-11-23",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "지방시대위원회 인스타그램(@balance.go.kr)이나 유튜브 채널(@Balanced.Development) 팔로우",
+    "2026 대한민국 지방시대 엑스포 홈페이지에서 사전등록 후 완료 화면 캡처",
+    "프로필 링크의 이벤트 폼에 인증샷 제출"
+   ],
    "high_value": false,
    "amount": 3000,
    "order": 100
@@ -4401,6 +5806,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 16일",
    "verified_at": "2026-11-23",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "한국전기연구원 SNS 1개 이상 팔로우",
+    "네이버폼 만족도 조사 응답 후 제출"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -4422,6 +5833,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 17일 해당 영상 고정 댓글",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "대한민국정부 유튜브 구독, 영상 좋아요",
+    "국가정상화 프로젝트 티저 영상에 감상평과 응원 메시지 댓글"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -4443,6 +5860,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 10일",
    "verified_at": "2026-11-24",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "연암공과대학교 인스타그램(@yonam.tech) 팔로우",
+    "게시물 좋아요 후 이모지 초성 퀴즈 정답을 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4464,6 +5887,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 7일 일괄 안내",
    "verified_at": "2026-11-24",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "@bebefair_ 팔로우",
+    "이벤트 게시물 좋아요",
+    "이벤트 게시물 리그램"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4485,6 +5915,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "2026년 6호 웹진(12월 발행)",
    "verified_at": "2026-11-24",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "바이오세이프티 웹진(kbchwebzine.or.kr) 접속",
+    "구독신청 팝업 이미지를 눌러 구독 신청 폼 입력"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4506,6 +5942,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 31일 개별 통보",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "카카오같이가치 모금 페이지 '돌봄에 멈춰 있던 청년의 내일, 다시 시작할 수 있도록'에서 응원·댓글·공유 중 하나 참여",
+    "참여 이벤트 네이버폼(naver.me/5nhNhetb) 작성"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -4527,6 +5969,13 @@
    "source": "핫딜헌터",
    "announcement": "이벤트 종료 후 모두의 AI 실험실 공지사항",
    "verified_at": "2026-11-24",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "모두의 AI 실험실 회원가입(약관 동의·이메일 등록) 후 바이브코딩 SNS 공유 이벤트 페이지에서 홍보문구 복사",
+    "내 SNS에 홈페이지 주소와 홍보문구를 게시",
+    "이벤트 페이지에 SNS 게시물 주소 등록"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4548,6 +5997,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "당첨자 개별 기프티콘 발송",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "지학사 공식 네이버 스마트스토어에서 찜(알림받기) 설정",
+    "찜(알림받기) 설정 화면 캡처",
+    "공식 블로그 글의 네이버폼에 캡처를 올리고 폼 작성"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -4569,6 +6025,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 10일 한울타리 공지사항",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "한울타리 공지의 이벤트 참여 구글폼 열기",
+    "한울타리와 함께한 사연이나 작별 인사를 2줄 이상 작성",
+    "통합 포털 개선사항을 최대 2개 고르고 이름·휴대폰 번호 입력 후 제출"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -4590,6 +6053,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "미세먼지 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4605,12 +6075,19 @@
    "d_day": "D-5",
    "d_num": 5,
    "type": "유튜브",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "축하의 메시지 작성하기",
    "url": "https://www.youtube.com/post/UgkxHCia-ltEZdixxvvqRRBKMZSZlQI-VYGR",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "축하의 메시지 작성하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4632,6 +6109,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "SNS 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4653,6 +6137,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "서산시 SNS 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4674,6 +6165,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "김천 굿즈 소문내기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4695,6 +6193,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "서울콘 이모지 3개 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4716,6 +6221,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "SK호크스 새 시즌 응원하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4737,6 +6249,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "직장맘 서비스 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4758,6 +6277,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "행운카드 고르기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4779,6 +6305,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "홈페이지 만족도 조사하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4800,6 +6333,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "퀴즈 두문제 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4815,12 +6355,19 @@
    "d_day": "D-5",
    "d_num": 5,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "팔로우하고 친구 태그하기",
    "url": "https://www.instagram.com/p/DgEmNmYR9y4",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "팔로우하고 친구 태그하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4842,6 +6389,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "블로그 이웃추가하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4863,6 +6417,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "케리뷰 영상 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4884,6 +6445,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "우리앙상블 이용 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4905,6 +6473,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "지식배움터 희망강의 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4926,6 +6501,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "만화 말풍선 대사 채우기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4947,6 +6529,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "청년센터 홍보영상 보기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4968,6 +6557,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "서울의 밤 영상 투표하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -4989,6 +6585,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "골든타임 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5010,6 +6613,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "해썹 영상 감상평 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5031,6 +6641,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "문화정보원 SNS 만족도 조사하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5052,6 +6669,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "DDP 겨울 상상하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5073,6 +6697,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "SNS 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -5094,6 +6725,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "의회용어 초성 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5115,6 +6753,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "새 영문 기관명 제안하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5136,6 +6781,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "숨은 치비언 마릿수 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5157,6 +6809,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "연구성과 홍보 만족도 조사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5178,6 +6837,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "소통친구 초성퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5199,6 +6865,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "웹툰 IP 보호 영상 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5220,6 +6893,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "유튜브 틱톡 구독하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 20000,
    "order": 100
@@ -5241,6 +6921,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "친환경연구센터 개소 축하 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5256,12 +6943,19 @@
    "d_day": "D-5",
    "d_num": 5,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "루피와 케미 좋은 친구 댓글 남기기",
    "url": "https://www.instagram.com/p/DgKB0juD6Cq",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "루피와 케미 좋은 친구 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5283,6 +6977,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 6000,
+   "reward_value_label": "약 6,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "꿈날개 숏폼 스토리 공유하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5304,6 +7005,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "품질특별상 수상분야 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5325,6 +7033,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "JG톡파원 영상 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5346,6 +7061,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "인천문화재단 유튜브 구독하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5367,6 +7089,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "개인정보 퀴즈와 의견 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5388,6 +7117,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "시간제보육 라이어 찾기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5409,6 +7145,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "서원 유튜브 구독하고 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5430,6 +7173,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "청도 명소 퍼즐 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5451,6 +7201,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "독서IN 홈페이지 만족도 조사하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5472,6 +7229,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "숏폼 드라마 감상평 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5493,6 +7257,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "올해의 콘텐츠 뽑기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5514,6 +7285,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "누리집 콘텐츠 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5535,6 +7313,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "통신 고민 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5556,6 +7341,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "역사관 만족도 설문 참여 후 인증하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5577,6 +7369,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "공공디자인 초성퀴즈 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5598,6 +7397,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "앞산 트리 소원 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -5613,12 +7419,19 @@
    "d_day": "D-5",
    "d_num": 5,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "팝업 기대게임 댓글 남기기",
    "url": "https://www.instagram.com/p/DgPSXwdESsK",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "팝업 기대게임 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5634,12 +7447,19 @@
    "d_day": "D-5",
    "d_num": 5,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "투자 고민 다섯글자로 쓰기",
    "url": "https://www.instagram.com/p/DgOx48uPTn8",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "투자 고민 다섯글자로 쓰기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5661,6 +7481,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 25000,
+   "reward_value_label": "약 2만 5천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "새해 소원 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5676,12 +7503,19 @@
    "d_day": "D-5",
    "d_num": 5,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "최애 고래잇 댓글 남기기",
    "url": "https://www.instagram.com/p/DgOw5s_s7D-",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "최애 고래잇 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5703,6 +7537,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "보상 선택 밸런스게임 투표하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5718,12 +7559,19 @@
    "d_day": "D-5",
    "d_num": 5,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "10만 팔로워 축하하기",
    "url": "https://www.instagram.com/p/DgJ8YSKzCSl",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "10만 팔로워 축하하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5739,12 +7587,19 @@
    "d_day": "D-5",
    "d_num": 5,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "나눔온도 100도 응원하기",
    "url": "https://www.instagram.com/p/DgOkMfkEfJC",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "나눔온도 100도 응원하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5766,6 +7621,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "키즈폰 이름 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5787,6 +7649,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 9일 홈페이지 새소식·개별 문자",
    "verified_at": "2026-11-23",
+   "reward_value": 150000,
+   "reward_value_label": "약 15만원",
+   "steps": [
+    "국민연금공단 홈페이지 만족도 조사에서 설문 참여하기",
+    "설문 제출 후 본인인증하고 경품 받을 주소 입력"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 9
@@ -5808,6 +7676,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 250000,
+   "reward_value_label": "약 25만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "경북 힐링 관광지 투표하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 100
@@ -5829,6 +7704,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-23",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "서울시 엠보팅 「서울온 만족도 조사」 접속",
+    "서울온 서비스 만족도 문항 응답 후 제출"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5850,6 +7731,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 11일 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@chungnamtour 팔로우",
+    "프로필 링크 만족도 조사 작성 후 제출"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -5871,6 +7758,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "2026년 12월 14일 예정, 누리집 공지공고",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "국립중앙도서관 공지의 바로가기로 누리집 설문조사 페이지 접속",
+    "설문 응답과 휴대전화 번호 입력, 개인정보 동의 후 제출"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5886,12 +7779,18 @@
    "d_day": "D-6",
    "d_num": 6,
    "type": "설문·웹폼",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택 → 기대평 댓글 작성 후 응모하기",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=401659",
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 8일 문화포털 당첨자발표",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택",
+    "기대평 댓글 작성 후 응모하기"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5913,6 +7812,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-24",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "@hellossafycial 팔로우",
+    "이벤트 게시물에 축하 이모티콘 1개 댓글",
+    "구글폼에 이름·연락처·인스타 계정 제출"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5934,6 +7840,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "평생교육 포럼 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5955,6 +7868,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "생활문화 빈칸 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5976,6 +7896,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "저작권 강의 추천하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -5997,6 +7924,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "수원이 순간포착 단어 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6018,6 +7952,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "i-Tube 서비스 만족도 조사하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6039,6 +7980,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "청년정책포럼 스토리 공유하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6060,6 +8008,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "뉴스 빈칸퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 50000,
    "order": 100
@@ -6081,6 +8036,12 @@
    "source": "핫딜헌터",
    "announcement": "2026년 12월 11일(인스타그램·누리집 공지)",
    "verified_at": "2026-11-23",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "강원문화재단 공지의 2026 고객만족도 조사 구글폼 접속",
+    "설문 응답, 개인정보 제공 동의"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6102,6 +8063,12 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-23",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인터넷우체국 공지 이미지의 QR코드로 설문 접속",
+    "개인정보 수집 동의 후 약 1분 설문 응답"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6123,6 +8090,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 10일~15일 당첨자 발표 및 배송지 입력, 12월 17일 발송",
    "verified_at": "2026-11-24",
+   "reward_value": 60000,
+   "reward_value_label": "약 6만원",
+   "steps": [
+    "EBS 로그인",
+    "시청자상 후보 4개 프로그램 중 하나 선택",
+    "투표하기"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6144,6 +8118,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "핸드볼 H리그 선수 응원하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6165,6 +8146,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "참여단 콘텐츠 투표하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6186,6 +8174,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "군의회 응원 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -6207,6 +8202,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 6000,
+   "reward_value_label": "약 6,000원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "청년몰 이름 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6228,6 +8230,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "연수구 최고의 순간 투표하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6249,6 +8258,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "강서구 SNS 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6270,6 +8286,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "울산교육 홍보 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6291,6 +8314,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "미디어교육센터 SNS 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -6312,6 +8342,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "방폐물 안전관리 영상 감상평 쓰기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6333,6 +8370,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "금연길라잡이 N행시 짓기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6354,6 +8398,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 6000,
+   "reward_value_label": "약 6,000원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "만족도 설문조사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6375,6 +8426,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "블로그 대상 축하 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6396,6 +8454,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "NH농협카드 댓글 작성하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6417,6 +8482,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "과정평가형 자격 SNS 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6438,6 +8510,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "겨울 드라이브 추천곡 쓰기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6459,6 +8538,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "커리어 성향 테스트 인증하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -6480,6 +8566,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "원주시 누리집 설문조사하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6501,6 +8594,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "장바구니 재료 찾기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6522,6 +8622,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 16일 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "연제구 공식 SNS(인스타·페이스북·블로그 중 하나) 팔로우",
+    "이벤트 게시글에 연제구 홈페이지 의견 댓글",
+    "네이버폼 응모 양식 제출(프로필 링크 모음)"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6543,6 +8650,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 16일",
    "verified_at": "2026-11-24",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "가장 힘이 되는 안부의 말을 골라 문구 그대로 댓글",
+    "필수 해시태그 3개(한국생명존중희망재단·안부나눔캠페인·일상안부) 함께 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6564,6 +8677,12 @@
    "source": "핫딜헌터",
    "announcement": "12월 15일 공식몰 공지사항",
    "verified_at": "2026-11-24",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "온작 공식몰(onzakmall.com) 무료 회원가입 후 로그인",
+    "코스트코 입점 축하 이벤트 게시글 댓글창에 입점 축하·응원 댓글 남기기"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6585,6 +8704,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "국군 장병 응원 메시지 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6606,6 +8732,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "소비절약 초성퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6627,6 +8760,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "관광인 만족도 조사하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6648,6 +8788,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "쓰레기 실명제 의견 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6663,12 +8810,19 @@
    "d_day": "D-8",
    "d_num": 8,
    "type": "유튜브",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "영상 감상평 댓글 남기기",
    "url": "https://www.youtube.com/post/UgkxG19Olr33EZgMYizTpcnN3JWEknW4fnRG",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "영상 감상평 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6684,12 +8838,19 @@
    "d_day": "D-8",
    "d_num": 8,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "뉴스레터 만족도 설문하기",
    "url": "https://www.instagram.com/p/DgJiC-yE1YX",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "뉴스레터 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6711,6 +8872,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "지역상생 영상 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6732,6 +8900,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "레드플래그 테스트 인증하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6753,6 +8928,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "목우촌 할인상품 고르기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6774,6 +8956,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "사천 영상퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6795,6 +8984,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 350000,
+   "reward_value_label": "약 35만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "송파TV 만족도 조사하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 100
@@ -6816,6 +9012,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "2026년 12월 15일 인천사랑운동시민협의회 홈페이지 공지",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인천사랑운동시민협의회 공식 인스타그램 팔로우",
+    "G20 응원 영상을 내 인스타그램 스토리에 공유",
+    "스토리에 @인천사랑운동시민협의회 계정 언급"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -6837,6 +9040,12 @@
    "source": "핫딜헌터",
    "announcement": "2026년 12월 넷째 주 이후 개별 안내",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "학부모On누리 회원으로 신규 가입(1단계만 해도 추첨 대상)",
+    "선택: 교육온 강의 수강신청(2단계), 1차시 이상 학습(3단계)"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -6858,6 +9067,14 @@
    "source": "핫딜헌터",
    "announcement": "12월 16일 게시물 고정 댓글",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "프로필 링크에서 NH pay x 박지훈 광고 시청",
+    "게시물 좋아요",
+    "@nhcard.official 팔로우",
+    "퀴즈 정답을 댓글로 남기기"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -6879,6 +9096,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 16일 홈페이지 공지·개별 통보",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "충북광역치매센터 유튜브 채널 구독",
+    "4분기 이벤트 영상(충청북도 치매안심등불)에 좋아요 후 감상평 댓글",
+    "구글폼에 이름·닉네임, 휴대폰 번호, 주소를 적어 응모"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -6900,6 +9124,12 @@
    "source": "핫딜헌터",
    "announcement": "12월 23~31일 중 인스타 스토리·개별 DM",
    "verified_at": "2026-11-24",
+   "reward_value": 5000,
+   "reward_value_label": "약 5,000원",
+   "steps": [
+    "강남구 인스타그램(@gangnam_korea) 팔로우",
+    "11~12월 피드 게시물 1개 이상에 좋아요 또는 댓글"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -6921,6 +9151,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@sobisobinet 팔로우",
+    "하이라이트 [동계에너지절약선언문]의 선언문을 내 스토리에 공유하며 @sobisobinet 태그",
+    "이벤트 게시물에 '참여 완료' 댓글"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -6942,6 +9179,13 @@
    "source": "핫딜헌터",
    "announcement": "2026년 12월 17일",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "대한민국 구석구석 이벤트 페이지에서 K-관광마켓 11곳 둘러보기",
+    "올해 최고의 시장 1곳과 선택 이유 고르기",
+    "만족도조사 5문항 응답 후 이름·휴대폰 번호 입력"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -6963,6 +9207,12 @@
    "source": "핫딜헌터",
    "announcement": "12월 중 당첨자 개별 연락",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인문360 공지의 구글폼 만족도 조사(약 3분) 응답",
+    "개인정보 수집에 동의하고 설문 완료"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -6984,6 +9234,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 14일 개별 연락",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "국립현대미술관 뮤클리 2026 설문조사 글에서 응모하기 누르기",
+    "네이버폼 설문 답변 제출"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -7005,6 +9261,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "유튜브 인스타 구독하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7026,6 +9289,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "SNS 연말 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7047,6 +9317,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "문화셈터 및 국가승인통계 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7068,6 +9345,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "생태길 영상 감상평 쓰기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7089,6 +9373,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "한화청소년오케스트라 응원하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7110,6 +9401,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "눈 내리는 빛의 숲 소문내기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7131,6 +9429,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "포천댕댕여행 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7146,12 +9451,19 @@
    "d_day": "D-9",
    "d_num": 9,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "블로그 응원 댓글 남기기",
    "url": "https://www.instagram.com/p/DgMoDsNkgTn",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "블로그 응원 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7173,6 +9485,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-29",
+   "reward_value": 6000,
+   "reward_value_label": "약 6,000원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "참여하고픈 연구 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7188,12 +9507,19 @@
    "d_day": "D-9",
    "d_num": 9,
    "type": "설문·웹폼",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "자전거 이용자 만족도 조사하기",
    "url": "https://bike.go.kr/bbs/view.do?bbsSn=39035&key=2008148345526",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "자전거 이용자 만족도 조사하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7215,6 +9541,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "공연 기대평 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -7236,6 +9569,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 14일 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@kgs_safety 팔로우",
+    "프로필 링크의 2026 SNS 만족도 조사 응답 후 제출"
+   ],
    "high_value": false,
    "amount": 20000,
    "order": 100
@@ -7257,6 +9596,14 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 17일 발표 예정",
    "verified_at": "2026-11-23",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "김포시의회 SNS 구독(팔로우)",
+    "이벤트 게시물 좋아요",
+    "사진 속 사라진 퍼즐 조각 찾기",
+    "네이버폼(프로필 링크·QR)에 구독 인증 화면과 정답 제출"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7278,6 +9625,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "도로교통공단 대표 홈페이지 고객만족도 설문 접속",
+    "홈페이지 이용 경험 문항 응답 후 제출"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -7299,6 +9652,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 17일",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@korea.post 팔로우",
+    "이벤트 게시물을 내 스토리 또는 피드에 공유",
+    "게시물에 '참여완료' 댓글"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -7314,12 +9674,19 @@
    "d_day": "D-10",
    "d_num": 10,
    "type": "유튜브",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "러브온탑 영상 퀴즈 맞히기",
    "url": "https://www.youtube.com/post/UgkxUaUdNkIREjZAOeK9Bq8YQfmdRyliEbZI",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 9000,
+   "reward_value_label": "약 9,000원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "러브온탑 영상 퀴즈 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7341,6 +9708,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "비전 빈칸퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -7362,6 +9736,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "친구 가족에게 연말 덕담하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7377,12 +9758,19 @@
    "d_day": "D-10",
    "d_num": 10,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "완도군 SNS 만족도 설문하기",
    "url": "https://www.instagram.com/p/DgL2kdgEtdP",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "완도군 SNS 만족도 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7404,6 +9792,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-23",
+   "reward_value": 800000,
+   "reward_value_label": "약 80만원",
+   "steps": [
+    "모두의 광장 국민심사에서 정부혁신 우수사례 투표 열기",
+    "장관급 또는 차관급 기관 사례 중 우수사례 3건 골라 투표",
+    "경품 받을 이름·휴대폰 번호 입력"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 100
@@ -7425,6 +9820,14 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 16일 개별 DM",
    "verified_at": "2026-11-23",
+   "reward_value": 900000,
+   "reward_value_label": "약 90만원",
+   "steps": [
+    "삼립 인스타그램(@samlip.official) 팔로우",
+    "TV·온라인 영상·옥외 화면 등에 나오는 삼립호빵 광고를 직접 촬영하거나 캡처해 내 피드나 스토리에 @samlip.official 태그하고 업로드",
+    "프로필 링크의 네이버폼에 인증샷 제출",
+    "이벤트 게시물에 '올겨울 호빵 몇개?' 댓글 작성"
+   ],
    "high_value": true,
    "amount": 50000,
    "order": 100
@@ -7446,6 +9849,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 200000,
+   "reward_value_label": "약 20만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "수출 퍼즐 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 100
@@ -7467,6 +9877,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 16일 인스타 스토리 발표 후 문자 발송",
    "verified_at": "2026-11-24",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "키움증권 공식 인스타그램(@kiwoom.official) 팔로우",
+    "이미지 속 빈칸 글자를 조합한 정답을 댓글로 작성",
+    "프로필 링크 네이버폼에 개인정보 제공 동의, 연락처, 빈칸 정답 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7488,6 +9905,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 16일 개별 DM",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@gwangju_shinsegae 팔로우",
+    "이벤트 게시물 좋아요",
+    "전하고 싶은 감사의 마음을 사연과 함께 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -7509,6 +9933,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "이모지 퀴즈 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7530,6 +9961,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "해양박물관 SNS 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7551,6 +9989,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "유튜브 이벤트 영상·글 열기",
+    "청년문화예술패스 알리기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7572,6 +10017,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "북구보건소 건강증진사업 설문 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7593,6 +10045,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "광주에 바라는 새해 소망 전하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7608,12 +10067,19 @@
    "d_day": "D-12",
    "d_num": 12,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "대한체육회 SNS 설문하기",
    "url": "https://www.instagram.com/p/DgPTulEn1BE",
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "대한체육회 SNS 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7635,6 +10101,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "웹진 독자 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 50000,
    "order": 100
@@ -7656,6 +10129,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "힐링명소 추천하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7677,6 +10157,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "감 개수 맞히기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -7698,6 +10185,11 @@
    "source": "와니와지니",
    "announcement": "",
    "verified_at": "",
+   "reward_value": 2000000,
+   "reward_value_label": "약 200만원",
+   "steps": [
+    "게임 계정 로그인 → 탐정 스타일 테스트 참여 → 결과 공유로 열쇠 받고 추첨하기"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 9999
@@ -7719,6 +10211,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 18일",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "설문 페이지에서 KICJ SNS 채널 만족도 조사 응답",
+    "경품 발송용 휴대폰 번호 입력"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -7740,6 +10238,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "쌀력고사 듣기평가 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7761,6 +10266,12 @@
    "source": "핫딜헌터",
    "announcement": "12월 23일 디지털존 공식 블로그",
    "verified_at": "2026-11-23",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "디지털존 공식 블로그 이벤트 글의 퀴즈 3문제 정답을 모두 넣어 공개 댓글 작성",
+    "글 안의 네이버폼 설문 제출"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7782,6 +10293,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-26",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "장애인 통합돌봄 소문내기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7803,6 +10321,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "연금 고민 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7824,6 +10349,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "평생학습 수요조사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7845,6 +10377,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 17일 개별 안내",
    "verified_at": "2026-11-23",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "고려대학교병원 인스타그램(@kumedicine_official) 팔로우",
+    "2만 팔로워 축하·응원 댓글 작성",
+    "네이버폼에 정보 제출"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7866,6 +10405,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 중 착한가격업소 누리집 공지사항",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "구글폼에서 착한가격업소·누리집 이용자 만족도 설문 응답(약 5분)",
+    "휴대폰 번호 입력하고 개인정보 동의"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 100
@@ -7887,6 +10432,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "자동차 초성퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -7908,9 +10460,43 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 18일",
    "verified_at": "2026-11-23",
+   "reward_value": 2000000,
+   "reward_value_label": "약 200만원",
+   "steps": [
+    "공지의 구글폼에서 퀴즈 1문항 풀기",
+    "이어지는 만족도 조사까지 제출"
+   ],
    "high_value": true,
    "amount": 30000,
    "order": 38
+  },
+  {
+   "id": "rinnaimall-follow-202611",
+   "org": "린나이몰",
+   "title": "팔로우 + 인증 댓글 — 올리브영 5천원 200명",
+   "reward": "올리브영 모바일 상품권 5천원권",
+   "reward_detail": "올리브영 모바일 상품권 5천원권 200명",
+   "deadline": "2026-12-17",
+   "deadline_label": "12월 17일 마감",
+   "d_day": "D-16",
+   "d_num": 16,
+   "type": "인스타",
+   "category": "기프티콘·커피",
+   "how": "@rinnaimall 팔로우 → 게시물에 '팔로우 완료' 댓글 → 프로필 링크 응모폼 작성",
+   "url": "https://www.instagram.com/rinnaimall/p/Df3y-RxTMbO/",
+   "source": "핫딜헌터·와니와지니",
+   "announcement": "12월 21일 발표",
+   "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@rinnaimall 팔로우",
+    "게시물에 '팔로우 완료' 댓글",
+    "프로필 링크 응모폼 작성"
+   ],
+   "high_value": false,
+   "amount": 5000,
+   "order": 100
   },
   {
    "id": "culturego-kimsungjae-202611",
@@ -7929,7 +10515,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 18일 문화포털 당첨자발표",
    "verified_at": "2026-11-23",
-   "high_value": true,
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택",
+    "기대평 댓글 작성 후 응모하기"
+   ],
+   "high_value": false,
    "amount": 0,
    "order": 100
   },
@@ -7950,29 +10542,14 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 18일 문화포털 당첨자발표",
    "verified_at": "2026-11-23",
-   "high_value": true,
-   "amount": 0,
-   "order": 100
-  },
-  {
-   "id": "rinnaimall-follow-202611",
-   "org": "린나이몰",
-   "title": "팔로우 + 인증 댓글 — 올리브영 5천원 200명",
-   "reward": "올리브영 모바일 상품권 5천원권",
-   "reward_detail": "올리브영 모바일 상품권 5천원권 200명",
-   "deadline": "2026-12-17",
-   "deadline_label": "12월 17일 마감",
-   "d_day": "D-16",
-   "d_num": 16,
-   "type": "인스타",
-   "category": "기프티콘·커피",
-   "how": "@rinnaimall 팔로우 → 게시물에 '팔로우 완료' 댓글 → 프로필 링크 응모폼 작성",
-   "url": "https://www.instagram.com/rinnaimall/p/Df3y-RxTMbO/",
-   "source": "핫딜헌터·와니와지니",
-   "announcement": "12월 21일 발표",
-   "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "문화포털 문화초대이벤트 해당 공연 페이지에서 초대 일시 선택",
+    "기대평 댓글 작성 후 응모하기"
+   ],
    "high_value": false,
-   "amount": 5000,
+   "amount": 0,
    "order": 100
   },
   {
@@ -7992,6 +10569,13 @@
    "source": "핫딜헌터",
    "announcement": "12월 23일 개별 DM",
    "verified_at": "2026-11-24",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "@hollys_mall 팔로우",
+    "할리스몰 회원가입",
+    "게시물에 팔로우 완료 또는 응원 댓글"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8013,6 +10597,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-24",
+   "reward_value": 5000,
+   "reward_value_label": "약 5,000원",
+   "steps": [
+    "@seouldementia 팔로우 후 기억에 남는 게시물에 응원 댓글",
+    "구글폼에서 구독 인증 체크, 치매 퀴즈 정답, 인식 설문 응답 후 휴대폰 번호 제출"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -8034,6 +10624,13 @@
    "source": "핫딜헌터",
    "announcement": "2026년 12월 22일",
    "verified_at": "2026-11-24",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "그린대로 로그인(비회원은 회원가입)",
+    "그린 AI 서비스 이용 동의",
+    "직접 질문, 예시 질문, 출발점 질문, 단계별 질문 중 한 가지 방법으로 그린 AI에 질문"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -8055,6 +10652,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "전북 뉴스레터 구독하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8076,6 +10680,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "삼다소담 구독하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8097,6 +10708,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 12000,
+   "reward_value_label": "약 1만 2천원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "항생제 내성 예방 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8118,6 +10736,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 23일 상품권 발송",
    "verified_at": "2026-11-23",
+   "reward_value": 100000,
+   "reward_value_label": "약 10만원",
+   "steps": [
+    "@hoyalenskorea 팔로우",
+    "구글폼에 팔로우한 인스타그램 아이디와 정보 입력 후 제출"
+   ],
    "high_value": true,
    "amount": 100000,
    "order": 100
@@ -8139,6 +10763,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 600000,
+   "reward_value_label": "약 60만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "ACE ETF에 솔직한 의견 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 100
@@ -8160,6 +10791,14 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 말 발표 예정",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "(구)광주·(구)전남 채널 모두 팔로우하고 이벤트 게시물 좋아요(블로그·인스타·카카오스토리 중 택1)",
+    "팔로우·좋아요 화면 캡처",
+    "네이버폼 작성 후 제출(이벤트 하이라이트 링크)",
+    "이벤트 게시물에 '참여완료' 댓글"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -8181,6 +10820,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 28일 해당 영상 고정 댓글",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "대한민국정부 유튜브 채널 구독, 영상 좋아요",
+    "〈우리 아빠는〉 영상에 가장 공감한 장면과 가족을 위해 애쓰는 부모님 모습을 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -8202,6 +10847,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 28일 인스타 스토리·대한민국 정부 네이버 블로그",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "대한민국정부 인스타그램 팔로우, 영상 좋아요",
+    "〈우리 아빠는〉 영상에서 가장 공감한 장면과 열심인 부모님 모습을 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -8223,6 +10874,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 23일 고정 댓글·개별 문자",
    "verified_at": "2026-11-24",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "@innopolis_official 팔로우, 이벤트 게시물 좋아요와 댓글",
+    "구글폼에서 옥외광고 만족도 조사 응답 후 이벤트 참여 신청"
+   ],
    "high_value": false,
    "amount": 2000,
    "order": 100
@@ -8244,6 +10901,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "올해의 키워드 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -8265,6 +10929,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "네이버 블로그 이벤트 글 열기",
+    "경찰 단기합격 설명회 소문내기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8286,6 +10957,13 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 4500,
+   "reward_value_label": "약 4,500원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "중구광장 만족도 조사하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8307,6 +10985,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 31일 개별 DM",
    "verified_at": "2026-11-23",
+   "reward_value": 300000,
+   "reward_value_label": "약 30만원",
+   "steps": [
+    "@mercure_seoul.magok 이벤트 게시물 열기",
+    "가장 즐기고 싶은 순간을 댓글로 남기기"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 9999
@@ -8328,6 +11012,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "경기도 뉴스레터 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8349,6 +11040,11 @@
    "source": "와니와지니",
    "announcement": "",
    "verified_at": "",
+   "reward_value": 100000,
+   "reward_value_label": "약 10만원",
+   "steps": [
+    "심부름 앱 씽잉에 무료 회원가입만 하면 자동 응모 (12/24까지 가입 회원 대상)"
+   ],
    "high_value": true,
    "amount": 100000,
    "order": 9999
@@ -8370,6 +11066,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "2026년 12월 26일 이후 4주 이내 개별 통보",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "소셜미디어에 KCA 글로벌 어린이 삼킴사고 예방 캠페인 포스터와 #CONSCIOUS_CHOKING #어린이삼킴사고예방 해시태그로 전체 공개 게시",
+    "게시물 캡처와 URL, 간단한 설문을 네이버폼(naver.me/5qLrs0DJ)으로 제출"
+   ],
    "high_value": false,
    "amount": 4700,
    "order": 100
@@ -8391,6 +11093,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "에코매거진 퀴즈 풀기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8412,6 +11121,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 31일 인스타그램 게시물·개별 DM",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "경상일보 인스타그램(@ksilbo_official) 팔로우",
+    "댓글에 '참여완료!'와 2026년 수고한 나에게 한마디 작성"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -8433,6 +11148,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-12-01",
+   "reward_value": 10000,
+   "reward_value_label": "약 1만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "고객만족도 설문조사 참여하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8454,6 +11176,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-27",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "해양환경 게임이나 설문하기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8475,6 +11204,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "2027년 1월 4일 개별 DM",
    "verified_at": "2026-11-24",
+   "reward_value": 300000,
+   "reward_value_label": "약 30만원",
+   "steps": [
+    "밀리토피아호텔 웨딩·호텔 인스타그램 팔로우",
+    "이벤트 게시물에 팔로우 완료 댓글 작성"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 100
@@ -8496,6 +11231,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "2027년 1월 8일 오전 11시 캠페인 페이지",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "캠페인 페이지에서 G20 인천 유치 응원 메시지 작성 후 서명",
+    "이름·연락처 입력하고 개인정보 동의 후 참여"
+   ],
    "high_value": false,
    "amount": 30000,
    "order": 100
@@ -8511,12 +11252,18 @@
    "d_day": "D-30",
    "d_num": 30,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "이벤트 게시물의 제대혈·제대조직 영상 시청 → 빈칸에 들어갈 정답을 게시물 댓글로 작성",
    "url": "https://www.instagram.com/celltree.official/p/Dbcmv15meen/",
    "source": "핫딜헌터·와니와지니",
    "announcement": "2027년 1월 15일 DM 개별 안내",
    "verified_at": "2026-11-24",
+   "reward_value": 20000,
+   "reward_value_label": "약 2만원",
+   "steps": [
+    "이벤트 게시물의 제대혈·제대조직 영상 시청",
+    "빈칸에 들어갈 정답을 게시물 댓글로 작성"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8532,12 +11279,19 @@
    "d_day": "D-30",
    "d_num": 30,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "데이투 여행지 댓글 남기기",
    "url": "https://www.instagram.com/p/DgAPd68ydhS",
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-25",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인스타그램 이벤트 게시물 열기",
+    "데이투 여행지 댓글 남기기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8559,6 +11313,13 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "",
    "verified_at": "2026-11-28",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "주최사 이벤트 페이지 열기",
+    "리스본에서 하고 싶은 것 고르기",
+    "원문에 적힌 참여 방법대로 응모"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 100
@@ -8580,6 +11341,12 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "인천시 누리집 시민참여 설문조사 「2045년 인천도시기본계획 및 생활권계획 시민의견 수렴」 접속",
+    "로그인 후 약 3분 설문 응답"
+   ],
    "high_value": false,
    "amount": 5000,
    "order": 100
@@ -8601,6 +11368,12 @@
    "source": "핫딜헌터",
    "announcement": "",
    "verified_at": "2026-11-23",
+   "reward_value": 300000,
+   "reward_value_label": "약 30만원",
+   "steps": [
+    "서울신문 회원 로그인 후 광고 후보작 보기",
+    "광고 3편에 한줄평 쓰고 뉴스레터·네이버 뉴스 구독"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 3
@@ -8622,6 +11395,12 @@
    "source": "핫딜헌터",
    "announcement": "11월 30일 인스타그램 발표",
    "verified_at": "2026-11-23",
+   "reward_value": 800000,
+   "reward_value_label": "약 80만원",
+   "steps": [
+    "@golfstorytour 팔로우",
+    "이벤트 게시물에 퀴즈 정답 댓글"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 15
@@ -8643,6 +11422,11 @@
    "source": "와니와지니",
    "announcement": "",
    "verified_at": "",
+   "reward_value": 2000000,
+   "reward_value_label": "약 200만원",
+   "steps": [
+    "카카오게임에서 사전예약 → 받은 룰렛 이용권으로 룰렛 참여 (카카오 계정당 1회, 친구 초대는 선택)"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 9999
@@ -8664,6 +11448,11 @@
    "source": "와니와지니",
    "announcement": "",
    "verified_at": "",
+   "reward_value": 800000,
+   "reward_value_label": "약 80만원",
+   "steps": [
+    "공식 사전예약 페이지에서 휴대폰 번호 입력 + 개인정보 수집·이용 동의"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 9999
@@ -8685,6 +11474,11 @@
    "source": "와니와지니",
    "announcement": "",
    "verified_at": "",
+   "reward_value": 150000,
+   "reward_value_label": "약 15만원",
+   "steps": [
+    "공식 사전예약 페이지에서 휴대폰 번호 입력 (번호당 1회) → 자동 응모"
+   ],
    "high_value": true,
    "amount": 0,
    "order": 9999
@@ -8700,12 +11494,18 @@
    "d_day": "상시",
    "d_num": null,
    "type": "인스타",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "@ticketlink.co.kr 팔로우 → 이벤트 게시물에 전시 기대평 댓글",
    "url": "https://www.instagram.com/ticketlink.co.kr/reel/Df83SolO9cQ/",
    "source": "핫딜헌터",
    "announcement": "11월 26일 개별 DM",
    "verified_at": "2026-11-23",
+   "reward_value": 50000,
+   "reward_value_label": "약 5만원",
+   "steps": [
+    "@ticketlink.co.kr 팔로우",
+    "이벤트 게시물에 전시 기대평 댓글"
+   ],
    "high_value": false,
    "amount": 0,
    "order": 2
@@ -8721,12 +11521,19 @@
    "d_day": "상시",
    "d_num": null,
    "type": "설문·웹폼",
-   "category": "기타",
+   "category": "기프티콘·커피",
    "how": "graildrop.cards에서 이메일로 무료 사전등록 → @graildrop.cards 팔로우한 인스타그램 아이디 입력 → 약관과 이메일 소…",
    "url": "https://graildrop.cards/",
    "source": "핫딜헌터·와니와지니",
    "announcement": "이벤트 종료 후 개별 안내",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "graildrop.cards에서 이메일로 무료 사전등록",
+    "@graildrop.cards 팔로우한 인스타그램 아이디 입력",
+    "약관과 이메일 소식 수신 동의"
+   ],
    "high_value": false,
    "amount": 10,
    "order": 32
@@ -8748,6 +11555,12 @@
    "source": "핫딜헌터·와니와지니",
    "announcement": "12월 4일 게시글에서 발표 · 이후 일주일 내 발송",
    "verified_at": "2026-11-23",
+   "reward_value": 30000,
+   "reward_value_label": "약 3만원",
+   "steps": [
+    "쉐어잇 가입·로그인",
+    "밸런스게임에서 선택하고 의견 댓글 남기기"
+   ],
    "high_value": false,
    "amount": 10000,
    "order": 51

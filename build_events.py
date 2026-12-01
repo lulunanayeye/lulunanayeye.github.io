@@ -107,6 +107,79 @@ GIFT = [
     "콜라", "사이다", "생수", "스낵", "젤리", "마카롱", "와플", "샌드",
 ]
 
+# 경품 추정 단가표 (원). 문구에 이 키워드가 있으면 이 값을 후보로 삼고, 가장 큰 값을 쓴다.
+PRICE_TABLE: list[tuple[tuple[str, ...], int]] = [
+    (("안마의자",), 2_500_000),
+    (("김치냉장고", "냉장고"), 2_000_000),
+    (("그래픽카드", "rtx"), 2_000_000),
+    (("맥북",), 2_000_000),
+    (("oled", "tv"), 1_600_000),
+    (("세탁기", "건조기", "스타일러"), 1_500_000),
+    (("아이폰",), 1_500_000),
+    (("리코", "카메라"), 1_300_000),
+    (("노트북", "그램 노트북"), 1_300_000),
+    (("크루즈",), 1_000_000),
+    (("아이패드",), 1_000_000),
+    (("갤럭시 탭", "태블릿"), 900_000),
+    (("에어팟 맥스",), 900_000),
+    (("식기세척기",), 900_000),
+    (("항공권", "왕복 항공"), 800_000),
+    (("플레이스테이션", "ps5"), 800_000),
+    (("드론",), 800_000),
+    (("로봇청소기",), 800_000),
+    (("갤럭시 s", "갤럭시 z", "갤럭시s", "갤럭시z", "갤럭시 버즈"), 800_000),
+    (("커피머신",), 700_000),
+    (("다이슨",), 600_000),
+    (("청소기",), 600_000),
+    (("프로젝터",), 600_000),
+    (("공기청정기",), 500_000),
+    (("비데",), 500_000),
+    (("자전거",), 500_000),
+    (("전동킥보드",), 500_000),
+    (("금 1돈", "골드"), 500_000),
+    (("명품", "샤넬", "루이비통", "가죽"), 500_000),
+    (("스마트워치", "애플워치", "갤럭시워치", "워치"), 400_000),
+    (("모니터",), 400_000),
+    (("인덕션",), 400_000),
+    (("닌텐도",), 400_000),
+    (("마샬", "스피커"), 350_000),
+    (("숙박권", "호텔", "리조트", "객실", "스테이", "펜션"), 300_000),
+    (("마사지기",), 300_000),
+    (("골프",), 300_000),
+    (("제습기",), 300_000),
+    (("에어팟",), 250_000),
+    (("버즈",), 200_000),
+    (("캠핑", "텐트"), 200_000),
+    (("오븐",), 200_000),
+    (("프린터",), 200_000),
+    (("이어폰", "헤드폰", "헤드셋"), 150_000),
+    (("가습기",), 150_000),
+    (("전자레인지",), 150_000),
+    (("키보드",), 150_000),
+    (("에어프라이어",), 120_000),
+    (("전동칫솔",), 100_000),
+    (("선풍기",), 80_000),
+    (("전기포트",), 60_000),
+    (("화장품", "세럼", "쿠션", "립틴트", "스킨"), 60_000),
+    (("초대권", "관람권", "티켓"), 50_000),
+    (("한우", "한돈", "농수산물", "상주쌀", "쌀"), 50_000),
+    (("보조배터리",), 40_000),
+    (("상품권"), 30_000),  # 금액이 따로 적혀 있으면 그 금액이 우선
+    (("도서", "책"), 30_000),
+    (("주유권",), 30_000),
+    (("피자",), 25_000),
+    (("치킨", "황금올리브", "허니콤보"), 20_000),
+    (("영화",), 15_000),
+    (("이용권", "쿠폰", "굿즈", "달력", "캘린더", "피규어"), 12_000),
+    (("네이버페이", "카카오페이", "토스", "포인트"), 10_000),
+    (("햄버거", "버거", "샌드위치", "샐러드", "세트"), 9_000),
+    (("배스킨", "아이스크림", "빙수"), 8_000),
+    (("도넛", "베이커리", "빵", "쿠키", "디저트", "케이크"), 6_000),
+    (("편의점", "gs25", "cu", "세븐일레븐"), 5_000),
+    (("커피", "아메리카노", "라떼", "핫초코", "자몽"), 4_500),
+]
+DEFAULT_VALUE = 20_000
+
 AMOUNT_RE = re.compile(r"(\d[\d,]*)\s*(만\s*원|천\s*원|원)")
 
 
@@ -123,12 +196,33 @@ def max_amount(text: str) -> int:
     return best
 
 
-def classify(reward: str, detail: str = "", org: str = "") -> str:
+def estimate_value(reward: str, detail: str = "") -> int:
+    """경품의 대표 가치(원)를 추정한다. 적힌 금액 > 단가표 > 기본값 순."""
     text = f"{reward} {detail}".lower()
-    amount = max_amount(text)
-    if any(k in text for k in HIGH_VALUE) or amount >= 10 * MANWON:
+    explicit = max_amount(text)
+    table = 0
+    for keys, value in PRICE_TABLE:
+        if any(k in text for k in keys):
+            table = max(table, value)
+    if explicit or table:
+        return max(explicit, table)
+    return DEFAULT_VALUE
+
+
+def value_label(v: int) -> str:
+    if v >= 100_000 and v % 10_000 == 0:
+        return f"약 {v // 10_000}만원"
+    if v >= 10_000 and v % 1_000 == 0:
+        rest = (v % 10_000) // 1_000
+        return f"약 {v // 10_000}만원" if rest == 0 else f"약 {v // 10_000}만 {rest}천원"
+    return f"약 {v:,}원"
+
+
+def classify(reward: str, detail: str = "", org: str = "", value: int = 0) -> str:
+    text = f"{reward} {detail}".lower()
+    if value >= 100_000 or any(k in text for k in HIGH_VALUE):
         return "고액·가전·IT"
-    if any(k in text for k in GIFT) or amount >= 3_000:
+    if any(k in text for k in GIFT) or value >= 3_000:
         return "기프티콘·커피"
     return "기타"
 
@@ -253,6 +347,7 @@ def load_hotdeal() -> list[dict]:
         how = " → ".join(core or steps)
         benefit = norm_space(d.get("benefit") or "")
         detail = norm_space(d.get("reward_detail") or "")
+        value = estimate_value(benefit, detail)
         eligibility = norm_space(d.get("eligibility") or "")
         org = norm_space(d.get("organizer") or "기관")
         out.append(
@@ -267,7 +362,8 @@ def load_hotdeal() -> list[dict]:
                 "deadline": deadline,
                 "deadline_label": norm_space(d.get("deadline_label") or ""),
                 "type": guess_type(d.get("official_url") or "", how, d.get("entry") or ""),
-                "category": classify(benefit, detail, org),
+                "category": classify(benefit, detail, org, value),
+                "reward_value": value,
                 "how": clean(how, 90),
                 "url": d.get("official_url") or "",
                 "announcement": norm_space(d.get("announcement") or ""),
@@ -320,7 +416,8 @@ def load_wani() -> list[dict]:
                 "deadline": deadline,
                 "deadline_label": label,
                 "type": guess_type(url, how),
-                "category": classify(reward, "", org),
+                "category": classify(reward, "", org, estimate_value(reward, "")),
+                "reward_value": estimate_value(reward, ""),
                 "how": clean(how, 90),
                 "url": url,
                 "announcement": "",
@@ -522,7 +619,10 @@ def merge() -> tuple[list[dict], dict]:
                 "source": m["source"],
                 "announcement": clean(m["announcement"], 50),
                 "verified_at": m["verified_at"],
-                "high_value": m["category"] == "고액·가전·IT",
+                "reward_value": m["reward_value"],
+                "reward_value_label": value_label(m["reward_value"]),
+                "steps": m["steps"][:4],
+                "high_value": m["reward_value"] >= 100_000,
                 "amount": max_amount(m["reward"] + " " + m["reward_detail"]),
                 "order": m["order"],
             }
