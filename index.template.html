@@ -394,9 +394,10 @@ function passesTab(e, tab) {
 }
 function sortList(list) {
   const dl = (e) => (e.d_num === null || e.d_num === undefined ? 999999 : e.d_num);
+  const dlDesc = (e) => (e.d_num === null || e.d_num === undefined ? -999999 : e.d_num);
   switch (state.sort) {
     case 'deadline_desc':
-      return list.sort((a, b) => (dl(b) - dl(a)) || (b.reward_value - a.reward_value) || (a._i - b._i));
+      return list.sort((a, b) => (dlDesc(b) - dlDesc(a)) || (b.reward_value - a.reward_value) || (a._i - b._i));
     case 'value_desc':
       return list.sort((a, b) => (b.reward_value - a.reward_value) || (dl(a) - dl(b)) || (a._i - b._i));
     case 'value_asc':
